@@ -1,0 +1,25 @@
+{
+  "name": "dcube-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "dev:db": "node scripts/dev-with-db.mjs",
+    "dev:inspect": "node scripts/inspect-appointments.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:booking": "node scripts/smoke-booking.mjs"
+  },
+  "dependencies": {
+    "mongoose": "^8.19.3",
+    "next": "^15.5.4",
+    "nodemailer": "^7.0.9",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0"
+  }
+}

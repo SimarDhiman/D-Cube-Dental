@@ -1,0 +1,124 @@
+.dc-quotes {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.dc-quotes__card {
+  position: relative;
+  flex: 1;
+  margin: 0;
+  padding: clamp(30px, 4vw, 46px) clamp(26px, 4vw, 52px) clamp(26px, 3vw, 38px);
+  background: #fff;
+  border: 1px solid var(--dc-border);
+  border-radius: var(--dc-r-lg);
+  box-shadow: var(--dc-shadow);
+  text-align: center;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dc-quotes__mark {
+  position: absolute;
+  top: 6px;
+  left: 26px;
+  color: var(--dc-bg-mint);
+  font-family: var(--dc-serif);
+  font-size: 7rem;
+  line-height: 1;
+  user-select: none;
+}
+
+.dc-quotes__stars {
+  position: relative;
+  margin-bottom: 16px;
+  color: #f2a413;
+  font-size: 1.05rem;
+  letter-spacing: 3px;
+}
+
+.dc-quotes blockquote {
+  position: relative;
+  margin: 0 0 22px;
+  font-family: var(--dc-serif);
+  font-size: clamp(1.08rem, 1rem + 0.55vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--dc-ink);
+}
+
+.dc-quotes figcaption {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dc-quotes figcaption strong { color: var(--dc-navy); font-size: 0.98rem; }
+
+.dc-quotes figcaption span {
+  color: var(--dc-teal-dark);
+  font-size: 0.815rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dc-quotes__nav {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: #fff;
+  border: 1px solid var(--dc-border-strong);
+  border-radius: 50%;
+  color: var(--dc-navy);
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.dc-quotes__nav:hover {
+  background: var(--dc-teal);
+  border-color: var(--dc-teal);
+  color: #fff;
+}
+
+.dc-quotes__dots {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 26px;
+}
+
+.dc-quotes__dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  background: var(--dc-border-strong);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.dc-quotes__dots button.is-active {
+  width: 26px;
+  border-radius: 999px;
+  background: var(--dc-teal);
+}
+
+.dc-quotes__cta {
+  margin-top: 22px;
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .dc-quotes__nav { display: none; }
+  .dc-quotes__mark { font-size: 5rem; left: 14px; }
+}
