@@ -4,7 +4,7 @@ import { clinic } from '@/content/clinic';
 import './Hero.css';
 
 const POINTS = [
-  'Guided implant surgery planned on 3D CBCT',
+  'Dental implants by an MDS Prosthodontist',
   'Single-sitting root canals with rotary endodontics',
   'Digital smile design previewed before you commit',
 ];
@@ -16,10 +16,6 @@ export default function Hero() {
 
       <div className="dc-container dc-hero__inner">
         <div className="dc-hero__copy">
-          <span className="dc-pill dc-hero__badge">
-            <ShieldIcon /> {clinic.accreditation}
-          </span>
-
           <h1>
             Advanced dental care,<br />
             <em>delivered gently.</em>
@@ -27,7 +23,7 @@ export default function Hero() {
 
           <p className="dc-lead">
             {clinic.legalName} brings implantology, orthodontics and cosmetic
-            dentistry under one roof — with in-house 3D imaging, so your
+            dentistry under one roof — with in-house digital X-ray, so your
             diagnosis and your plan happen in the same visit.
           </p>
 

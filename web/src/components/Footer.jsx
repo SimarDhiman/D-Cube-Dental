@@ -55,7 +55,7 @@ export default function Footer() {
           <h4>Clinic</h4>
           <ul>
             <li><Link href="/about">About D Cube</Link></li>
-            <li><Link href="/doctors">Meet the Doctors</Link></li>
+            <li><Link href="/doctors">Meet the Doctor</Link></li>
             <li><Link href="/gallery">Smile Gallery</Link></li>
             <li><Link href="/blog">Blog</Link></li>
             <li><Link href="/contact">Contact Us</Link></li>

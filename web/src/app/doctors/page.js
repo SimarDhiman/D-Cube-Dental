@@ -4,9 +4,9 @@ import CtaBand from '@/components/CtaBand';
 import { doctors } from '@/content/doctors';
 
 export const metadata = {
-  title: 'Meet the Doctors',
+  title: 'Meet the Doctor',
   description:
-    'The specialists at D Cube Dental — implantology, orthodontics, endodontics and paediatric dentistry, all resident in the practice.',
+    'Dr. Diksha — MDS Prosthodontist & Implantologist at D Cube Dental, with a fellowship in Facial Aesthetics & Cosmetology and 6+ years of experience.',
 };
 
 export default function DoctorsPage() {
@@ -14,14 +14,14 @@ export default function DoctorsPage() {
     <>
       <PageHero
         eyebrow="Our clinic"
-        title="Meet the doctors"
-        description="Four resident specialists. Complex cases move between them inside the same practice, on the same set of notes, without you being referred across town."
-        crumbs={[{ label: 'Meet the Doctors' }]}
+        title="Meet the doctor"
+        description="One dedicated specialist. Your case stays in trusted hands from start to finish, without you being referred across town."
+        crumbs={[{ label: 'Meet the Doctor' }]}
       />
 
       <section className="dc-section">
         <div className="dc-container">
-          <div className="dc-grid dc-grid--2">
+          <div className="dc-grid dc-grid--1" style={{ maxWidth: 560, margin: '0 auto' }}>
             {doctors.map((doctor) => (
               <DoctorCard key={doctor.slug} doctor={doctor} detailed />
             ))}

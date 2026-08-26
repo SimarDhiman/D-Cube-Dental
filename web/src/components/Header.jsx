@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
@@ -15,7 +15,7 @@ const NAV = [
     href: '/about',
     children: [
       { label: 'About D Cube', href: '/about' },
-      { label: 'Meet the Doctors', href: '/doctors' },
+      { label: 'Meet the Doctor', href: '/doctors' },
     ],
   },
   {
@@ -36,15 +36,21 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(null);
   const [scrolled, setScrolled] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState(null);
+  const closeTimer = useRef(null);
 
   // Close the mobile drawer whenever the route changes.
   useEffect(() => {
     setOpen(false);
     setExpanded(null);
+    setActiveDropdown(null);
   }, [pathname]);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+      setActiveDropdown(null);
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -65,7 +71,6 @@ export default function Header() {
     <header className={`dc-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="dc-topbar">
         <div className="dc-container dc-topbar__inner">
-          <span className="dc-topbar__item">{clinic.accreditation}</span>
           <div className="dc-topbar__right">
             <a href={`tel:${clinic.phone}`} className="dc-topbar__item">
               <PhoneIcon /> {clinic.phoneDisplay}
@@ -98,11 +103,23 @@ export default function Header() {
             {NAV.map((item) => (
               <li
                 key={item.label}
-                className={`dc-nav__item${item.children ? ' has-children' : ''}`}
+                className={`dc-nav__item${item.children ? ' has-children' : ''}${activeDropdown === item.label ? ' is-dropdown-open' : ''}`}
+                onMouseEnter={() => {
+                  if (item.children) {
+                    clearTimeout(closeTimer.current);
+                    setActiveDropdown(item.label);
+                  }
+                }}
+                onMouseLeave={() => {
+                  if (item.children) {
+                    closeTimer.current = setTimeout(() => setActiveDropdown(null), 120);
+                  }
+                }}
               >
                 <Link
                   href={item.href}
                   className={`dc-nav__link${isActive(item.href) ? ' is-active' : ''}`}
+                  onClick={() => setActiveDropdown(null)}
                 >
                   {item.label}
                   {item.children && <ChevronIcon />}
@@ -113,7 +130,7 @@ export default function Header() {
                     <ul>
                       {item.children.map((child) => (
                         <li key={child.href}>
-                          <Link href={child.href}>{child.label}</Link>
+                          <Link href={child.href} onClick={() => setActiveDropdown(null)}>{child.label}</Link>
                         </li>
                       ))}
                     </ul>

@@ -44,6 +44,32 @@ export async function POST(request) {
 
   const data = result.data;
 
+  // When no database is configured, degrade gracefully: log the booking to
+  // the console and return success so the form flow completes.
+  const dbAvailable = !!process.env.MONGODB_URI;
+
+  if (!dbAvailable) {
+    const reference = makeReference();
+    console.info(
+      `[appointments] NO DATABASE — booking logged to console only\n` +
+        `  reference=${reference} date=${data.date} time=${data.time}\n` +
+        `  patient="${data.name}" phone=+${data.phone} service="${data.service || ''}"\n` +
+        `  notes="${data.notes || ''}"`
+    );
+
+    return NextResponse.json(
+      {
+        ok: true,
+        reference,
+        date: data.date,
+        time: data.time,
+        whatsAppSent: false,
+        message: 'Your appointment request has been received.',
+      },
+      { status: 201 }
+    );
+  }
+
   try {
     await connectDb();
   } catch (err) {

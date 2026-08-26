@@ -35,6 +35,21 @@
   font-weight: 650;
 }
 
+.dc-doc__exp {
+  margin: 8px 0 0;
+  color: var(--dc-navy-soft);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.dc-doc__fellowship {
+  margin: 4px 0 0;
+  color: var(--dc-teal-dark);
+  font-size: 0.84rem;
+  font-weight: 500;
+  font-style: italic;
+}
+
 .dc-doc__bio {
   margin: 14px 0 0;
   font-size: 0.925rem;

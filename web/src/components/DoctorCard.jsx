@@ -17,6 +17,12 @@ export default function DoctorCard({ doctor, detailed = false }) {
         <h3>{doctor.name}</h3>
         <p className="dc-doc__cred">{doctor.credentials}</p>
         <p className="dc-doc__role">{doctor.role}</p>
+        {detailed && doctor.experience && (
+          <p className="dc-doc__exp">{doctor.experience}</p>
+        )}
+        {detailed && doctor.fellowship && (
+          <p className="dc-doc__fellowship">{doctor.fellowship}</p>
+        )}
         {detailed && <p className="dc-doc__bio">{doctor.bio}</p>}
         {detailed && doctor.focus?.length > 0 && (
           <ul className="dc-doc__focus">

@@ -27,7 +27,7 @@ export const metadata = {
     template: `%s | ${clinic.name}`,
   },
   description:
-    'D Cube Dental Smile & Implant Clinic — guided dental implants, clear aligners, single-sitting root canals, smile makeovers and gentle kids dentistry, with 3D CBCT imaging in-house.',
+    'D Cube Dental Smile & Implant Clinic — dental implants, clear aligners, single-sitting root canals, smile makeovers and gentle kids dentistry, with digital X-ray imaging in-house.',
   keywords: [
     'dental clinic',
     'dental implants',

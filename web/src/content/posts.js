@@ -9,7 +9,7 @@ export const posts = [
     excerpt:
       'Why quotes for the "same" implant vary so widely, and the four factors that genuinely change what you pay.',
     date: '2026-07-18',
-    author: 'Dr. A. Sharma',
+    author: 'Dr. Diksha',
     image: '/images/d1.jpg',
     readingMinutes: 6,
     body: [
@@ -20,7 +20,7 @@ export const posts = [
       { h: 'Why the cheapest quote is often the most expensive' },
       { p: 'Unbranded implant systems are cheaper up front but can be impossible to service a decade later if the manufacturer has gone. If the abutment for your implant is no longer made, a failed crown means replacing the whole implant. Ask which system is being used and whether components will still be available in fifteen years.' },
       { h: 'What to ask at your consultation' },
-      { p: 'Ask for the total written cost including the crown, not just the surgical phase. Ask whether a CBCT scan is included. Ask what happens, and who pays, if the implant fails to integrate. A clinic that answers all three directly is usually the one to trust.' },
+      { p: 'Ask for the total written cost including the crown, not just the surgical phase. Ask whether an X-ray is included. Ask what happens, and who pays, if the implant fails to integrate. A clinic that answers all three directly is usually the one to trust.' },
     ],
   },
   {
@@ -29,7 +29,7 @@ export const posts = [
     excerpt:
       'The reputation comes from the infection, not the treatment. Here is what happens in the chair, minute by minute.',
     date: '2026-06-30',
-    author: 'Dr. C. Verma',
+    author: 'Dr. Diksha',
     image: '/images/d2.jpeg',
     readingMinutes: 5,
     body: [
@@ -49,7 +49,7 @@ export const posts = [
     excerpt:
       'Aligners are not better than braces. They are better for some cases. Here is how to tell which one you are.',
     date: '2026-06-12',
-    author: 'Dr. B. Kaur',
+    author: 'Dr. Diksha',
     image: '/images/d3.jpg',
     readingMinutes: 7,
     body: [

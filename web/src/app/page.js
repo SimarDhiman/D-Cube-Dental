@@ -14,8 +14,8 @@ import './home.css';
 
 const TRUST = [
   { value: '12+', label: 'Specialist treatments' },
-  { value: '4', label: 'Resident specialists' },
-  { value: '3D', label: 'CBCT imaging in-house' },
+  { value: '6+', label: 'Years of experience' },
+  { value: 'X-Ray', label: 'Digital imaging in-house' },
   { value: '7 days', label: 'Open every week' },
 ];
 
@@ -25,8 +25,8 @@ const PILLARS = [
     body: 'Nothing is recommended until a scan or radiograph shows why it is needed. You see the same images we do.',
   },
   {
-    title: 'One roof, one team',
-    body: 'Implants, orthodontics, endodontics and paediatric care are all in-house. No being sent across town mid-treatment.',
+    title: 'One doctor, one relationship',
+    body: 'Dr. Diksha handles your case from consultation to completion. No being passed between different dentists mid-treatment.',
   },
   {
     title: 'Costs agreed in writing',
@@ -145,20 +145,20 @@ export default function HomePage() {
       <section className="dc-section">
         <div className="dc-container">
           <div className="dc-head dc-head--center">
-            <span className="dc-eyebrow">Meet the doctors</span>
-            <h2>The people who will actually treat you</h2>
-            <p>Four resident specialists, so your case stays inside one team.</p>
+            <span className="dc-eyebrow">Meet the doctor</span>
+            <h2>The person who will actually treat you</h2>
+            <p>One dedicated specialist — your case stays in trusted hands from start to finish.</p>
           </div>
 
-          <div className="dc-grid dc-grid--4">
+          <div className="dc-grid dc-grid--1" style={{ maxWidth: 480, margin: '0 auto' }}>
             {doctors.map((doctor) => (
-              <DoctorCard key={doctor.slug} doctor={doctor} />
+              <DoctorCard key={doctor.slug} doctor={doctor} detailed />
             ))}
           </div>
 
           <p style={{ textAlign: 'center', marginTop: 40 }}>
             <Link href="/doctors" className="dc-btn dc-btn--ghost">
-              Read their profiles
+              Read full profile
             </Link>
           </p>
         </div>

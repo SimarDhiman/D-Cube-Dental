@@ -117,7 +117,7 @@ a.dc-topbar__item:hover { color: #fff; }
 .dc-nav__item.has-children > .dc-nav__link svg {
   transition: transform 0.2s ease;
 }
-.dc-nav__item.has-children:hover > .dc-nav__link svg {
+.dc-nav__item.has-children.is-dropdown-open > .dc-nav__link svg {
   transform: rotate(180deg);
 }
 
@@ -139,7 +139,7 @@ a.dc-topbar__item:hover { color: #fff; }
   transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s;
 }
 
-.dc-nav__item:hover > .dc-dropdown,
+.dc-nav__item.is-dropdown-open > .dc-dropdown,
 .dc-nav__item:focus-within > .dc-dropdown {
   opacity: 1;
   visibility: visible;

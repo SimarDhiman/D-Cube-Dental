@@ -11,17 +11,17 @@ import '../home.css';
 export const metadata = {
   title: 'About the Clinic',
   description:
-    'D Cube Dental Smile & Implant Clinic — how we work, the technology we use, and the specialists who will treat you.',
+    'D Cube Dental Smile & Implant Clinic — how we work, the technology we use, and the doctor who will treat you.',
 };
 
 const VALUES = [
   {
     title: 'Imaging before opinions',
-    body: 'A CBCT or radiograph comes first. You see the same image we do, on the same screen, before any treatment is proposed.',
+    body: 'An X-ray or radiograph comes first. You see the same image we do, on the same screen, before any treatment is proposed.',
   },
   {
-    title: 'The whole team in one building',
-    body: 'An implant case that needs orthodontics, or a child who needs a specialist opinion, stays inside the same practice and the same notes.',
+    title: 'One doctor, one relationship',
+    body: 'From implants to cosmetic work, every case stays inside the same practice and the same set of notes — with one doctor who knows your full history.',
   },
   {
     title: 'Written plans, written costs',
@@ -36,7 +36,7 @@ const VALUES = [
 const FAQS = [
   {
     q: 'Do I need a referral to be seen?',
-    a: 'No. You can book directly for any service, including implants and orthodontics. We also accept referrals from other practices for CBCT imaging and specialist procedures.',
+    a: 'No. You can book directly for any service, including implants and orthodontics. We also accept referrals from other practices for X-ray imaging and specialist procedures.',
   },
   {
     q: 'How long is a first appointment?',
@@ -58,7 +58,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Our clinic"
         title="Advanced dentistry, delivered without the hard sell"
-        description={`${clinic.legalName} brings implantology, orthodontics, endodontics and paediatric dentistry together under one roof, with 3D imaging on site so diagnosis and planning happen in the same visit.`}
+        description={`${clinic.legalName} brings implantology, orthodontics, endodontics and paediatric dentistry together under one roof, with digital X-ray on site so diagnosis and planning happen in the same visit.`}
         crumbs={[{ label: 'About' }]}
       />
 
@@ -70,7 +70,7 @@ export default function AboutPage() {
                 <Image src="/images/d4.webp" alt="Inside the D Cube Dental surgery" width={420} height={700} sizes="(max-width: 900px) 50vw, 22vw" />
               </div>
               <div>
-                <Image src="/images/d3.jpg" alt="3D imaging equipment" width={420} height={315} sizes="(max-width: 900px) 50vw, 22vw" />
+                <Image src="/images/d3.jpg" alt="Digital X-ray equipment" width={420} height={315} sizes="(max-width: 900px) 50vw, 22vw" />
               </div>
               <div>
                 <Image src="/images/d7.jpeg" alt="Consultation in progress" width={420} height={315} sizes="(max-width: 900px) 50vw, 22vw" />
@@ -94,7 +94,7 @@ export default function AboutPage() {
               instead of a treatment slot.
             </p>
             <p>
-              <Link href="/doctors" className="dc-btn dc-btn--blue">Meet the team</Link>
+              <Link href="/doctors" className="dc-btn dc-btn--blue">Meet Dr. Diksha</Link>
             </p>
           </div>
         </div>
@@ -104,7 +104,7 @@ export default function AboutPage() {
         <div className="dc-container">
           <div className="dc-head dc-head--center">
             <span className="dc-eyebrow">How we work</span>
-            <h2>Four commitments we hold ourselves to</h2>
+            <h2>Commitments we hold ourselves to</h2>
           </div>
 
           <div className="dc-grid dc-grid--2">
@@ -123,12 +123,12 @@ export default function AboutPage() {
       <section className="dc-section">
         <div className="dc-container">
           <div className="dc-head dc-head--center">
-            <span className="dc-eyebrow">The team</span>
-            <h2>Four specialists, one set of notes</h2>
+            <span className="dc-eyebrow">Your doctor</span>
+            <h2>One specialist, one set of notes</h2>
           </div>
-          <div className="dc-grid dc-grid--4">
+          <div className="dc-grid dc-grid--1" style={{ maxWidth: 480, margin: '0 auto' }}>
             {doctors.map((d) => (
-              <DoctorCard key={d.slug} doctor={d} />
+              <DoctorCard key={d.slug} doctor={d} detailed />
             ))}
           </div>
         </div>

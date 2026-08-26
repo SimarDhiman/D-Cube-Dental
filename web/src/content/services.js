@@ -11,7 +11,7 @@ export const services = [
     featured: true,
     duration: '2 – 5 visits',
     intro:
-      'A dental implant is a titanium root placed into the jawbone to support a crown that looks, feels and functions like a natural tooth. Guided by 3D CBCT planning, we place implants with sub-millimetre precision so the final tooth sits exactly where it should.',
+      'A dental implant is a titanium root placed into the jawbone to support a crown that looks, feels and functions like a natural tooth. Guided by detailed X-ray imaging, we place implants with precision so the final tooth sits exactly where it should.',
     benefits: [
       'Preserves jawbone that otherwise shrinks after tooth loss',
       'No grinding down of the healthy teeth on either side',
@@ -19,14 +19,14 @@ export const services = [
       'Designed to last decades with routine care',
     ],
     steps: [
-      { title: 'Assessment & 3D scan', body: 'A CBCT scan maps bone volume and the position of nerves and sinuses before anything is planned.' },
+      { title: 'Assessment & X-ray', body: 'A digital X-ray and OPG map bone volume and the position of nerves and sinuses before anything is planned.' },
       { title: 'Guided placement', body: 'The implant is placed under local anaesthetic using a surgical guide printed from your scan. Most patients return to work the next day.' },
       { title: 'Healing & integration', body: 'Bone fuses to the implant over 3 – 4 months. A temporary tooth keeps the gap filled meanwhile.' },
       { title: 'Final crown', body: 'A porcelain crown is shade-matched to your neighbouring teeth and fitted permanently.' },
     ],
     faqs: [
       { q: 'Is the procedure painful?', a: 'The placement itself is done under local anaesthetic and most patients report less discomfort than an extraction. Mild soreness for two to three days is normal.' },
-      { q: 'Am I a candidate if I have been missing a tooth for years?', a: 'Often yes. Where bone has resorbed we can rebuild it with a graft or use shorter implants. The CBCT scan tells us definitively.' },
+      { q: 'Am I a candidate if I have been missing a tooth for years?', a: 'Often yes. Where bone has resorbed we can rebuild it with a graft or use shorter implants. The X-ray assessment tells us definitively.' },
       { q: 'How long do implants last?', a: 'With good hygiene and regular checkups, implants routinely last 20+ years. The crown on top may need replacing sooner.' },
     ],
   },
@@ -220,12 +220,12 @@ export const services = [
       'Some bite problems come from the position of the jaws themselves rather than the teeth. Where an underbite, open bite or marked asymmetry has a skeletal cause, we plan combined orthodontic and surgical correction with a maxillofacial team.',
     benefits: [
       'Addresses the skeletal cause, not just tooth position',
-      '3D planning of the surgical movement before theatre',
+      'Detailed imaging and planning of the surgical movement before theatre',
       'Improves chewing, breathing and facial balance',
       'Coordinated orthodontic and surgical timeline',
     ],
     steps: [
-      { title: 'Skeletal analysis', body: 'CBCT and cephalometric tracing quantify the discrepancy.' },
+      { title: 'Skeletal analysis', body: 'Radiographic and cephalometric tracing quantify the discrepancy.' },
       { title: 'Pre-surgical orthodontics', body: 'Braces align each arch to fit together after the jaws are repositioned.' },
       { title: 'Surgery', body: 'The maxillofacial surgeon repositions the jaw to the digital plan.' },
       { title: 'Finishing', body: 'Orthodontics settles the final bite, followed by retention.' },
@@ -259,26 +259,26 @@ export const services = [
     ],
   },
   {
-    slug: '3d-cbct-opg',
-    title: '3D CBCT & OPG Imaging',
-    short: 'In-house 3D radiology — no referral, no second trip.',
+    slug: 'digital-x-ray',
+    title: 'Digital X-Ray & OPG Imaging',
+    short: 'In-house digital X-ray — no referral, no second trip.',
     image: '/images/d3.jpg',
     duration: '10 min',
     intro:
-      'Cone beam CT produces a three-dimensional volume of your jaws at a fraction of the radiation dose of a medical CT. Having it in-house means implant planning, impacted-tooth assessment and root canal anatomy can all be resolved during your visit.',
+      'Digital X-ray produces detailed images of your teeth, jawbone and surrounding structures at a low radiation dose. Having it in-house means implant planning, impacted-tooth assessment and root canal anatomy can all be resolved during your visit.',
     benefits: [
-      'Full 3D view of bone, nerves and sinuses',
-      'Substantially lower dose than a medical CT',
+      'Detailed view of bone, teeth and surrounding anatomy',
+      'Low radiation dose with digital sensors',
       'Scan and report in the same appointment',
       'Digital copy provided for your records',
     ],
     steps: [
-      { title: 'Positioning', body: 'You stand or sit still while the scanner rotates once around your head.' },
-      { title: 'Reconstruction', body: 'The volume is reconstructed in under a minute.' },
+      { title: 'Positioning', body: 'You sit comfortably while the X-ray is taken in seconds.' },
+      { title: 'Image capture', body: 'The digital image is available on screen immediately.' },
       { title: 'Review', body: 'We walk you through the findings on screen in the same visit.' },
     ],
     faqs: [
-      { q: 'Can I get a scan without being a patient here?', a: 'Yes — we accept referrals for CBCT and OPG imaging from other practices.' },
+      { q: 'Can I get an X-ray without being a patient here?', a: 'Yes — we accept referrals for X-ray and OPG imaging from other practices.' },
     ],
   },
   {

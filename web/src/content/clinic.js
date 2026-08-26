@@ -1,6 +1,5 @@
 // ─────────────────────────────────────────────────────────────
 // SINGLE SOURCE OF TRUTH for clinic details.
-// TODO: replace every value marked PLACEHOLDER with the real one.
 // Everything else in the site reads from here, so one edit updates
 // the header, footer, contact page, schema.org markup and emails.
 // ─────────────────────────────────────────────────────────────
@@ -11,35 +10,33 @@ export const clinic = {
   tagline: 'Smile & Implant Clinic',
   strapline: 'Advanced Dental Care With Precision & Compassion',
 
-  // PLACEHOLDER — real address
   address: {
-    line1: 'SCO 24, First Floor',
-    line2: 'Sector 17, Main Market',
-    city: 'Chandigarh',
-    state: 'Punjab',
-    postalCode: '160017',
+    line1: 'First Floor, DSS - 166',
+    line2: 'Sector 25',
+    city: 'Panchkula',
+    state: 'Haryana',
+    postalCode: '134116',
     country: 'IN',
   },
 
-  phone: '+919000000000', // PLACEHOLDER — dial-able form, no spaces
-  phoneDisplay: '+91 90000 00000', // PLACEHOLDER
-  whatsapp: '919000000000', // PLACEHOLDER — country code + number, no +
-  email: 'hello@dcubedental.com', // PLACEHOLDER
+  phone: '+918283829449',
+  phoneDisplay: '+91 82838 29449',
+  whatsapp: '918283829449',
+  email: 'dcubedentalclinic@gmail.com',
 
-  // PLACEHOLDER — from Google Maps > Share > Embed a map
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Sector+17+Chandigarh&output=embed',
-  mapLinkUrl: 'https://maps.google.com/?q=Sector+17+Chandigarh',
-  googleReviewsUrl: 'https://g.page/r/placeholder/review', // PLACEHOLDER
+    'https://www.google.com/maps?q=D+Cube+Smile+and+Implant+Clinic+Sector+25+Panchkula&output=embed',
+  mapLinkUrl:
+    'https://www.google.com/maps/place/D+Cube+Smile+and+Implant+Clinic/@30.6697513,76.8848616,17z/',
+  googleReviewsUrl:
+    'https://www.google.com/maps/place/D+Cube+Smile+and+Implant+Clinic/@30.6697513,76.8848616,17z/',
 
   social: {
     facebook: 'https://facebook.com/', // PLACEHOLDER
-    instagram: 'https://instagram.com/', // PLACEHOLDER
+    instagram: 'https://www.instagram.com/d_cube_dental/',
     youtube: 'https://youtube.com/', // PLACEHOLDER
   },
 
-  // Used by the booking page to build time slots and by the footer.
-  // `closed: true` days offer no slots at all.
   hours: [
     { day: 'Monday', open: '10:00', close: '20:00' },
     { day: 'Tuesday', open: '10:00', close: '20:00' },
@@ -50,17 +47,14 @@ export const clinic = {
     { day: 'Sunday', open: '15:00', close: '20:00' },
   ],
 
-  // Lunch break — no slots generated inside this window.
   breakWindow: { start: '13:30', end: '14:30' },
 
   slotMinutes: 30,
-  // How many patients can hold the same slot (number of chairs/dentists).
   slotCapacity: 1,
-  // Bookings must be at least this far ahead, and at most this far out.
   minLeadHours: 2,
   maxAdvanceDays: 60,
 
-  accreditation: 'ISO 9001:2015 Certified', // PLACEHOLDER
+  accreditation: '',
 };
 
 export const HOURS_SUMMARY = [
